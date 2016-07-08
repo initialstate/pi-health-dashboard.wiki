@@ -1,4 +1,4 @@
-We will use psutil ([more info](https://pythonhosted.org/psutil/)) to get easy access to the majority of the system information we will use to build our dashboard. To install the psutil Python library, go to a terminal and type
+We will use psutil ([more info](https://pythonhosted.org/psutil/)) to get easy access to the majority of the system information we will use to build our dashboard. To install the psutil Python library, go to a terminal on your Pi and type
 
 ```
 $ sudo pip install psutil
