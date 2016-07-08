@@ -22,7 +22,7 @@ The gauge graph is extremely useful for data streams such as Disk Usage(%) and C
 
 ![Initial Dashboard](https://github.com/InitialState/pi-health-dashboard/wiki/img/dashboard_final.png)
 
-This is what my dashboard looks like after I finished customizing it. I can get a ton of information-at-a-glance such as disk usage, memory usage, spikes in CPU usages, CPU temperature changes, etc. 
+This is what my dashboard looks like after I finished customizing it. This dashboard is publicly shared for you to play with [here] (https://app.initialstate.com/#/tiles/3fde0e14-aa79-46eb-9a5e-a63c0150d53e). I can get a ton of information-at-a-glance such as disk usage, memory usage, spikes in CPU usages, CPU temperature changes, etc. 
 
 ![Initial Dashboard](https://github.com/InitialState/pi-health-dashboard/wiki/img/dashboard_final.gif)
 
