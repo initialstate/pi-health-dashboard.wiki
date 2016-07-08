@@ -4,7 +4,7 @@ We will use psutil ([more info](https://pythonhosted.org/psutil/)) to get easy a
 $ sudo pip install psutil
 ```
 
-After installation completes, we simply need to run a Python script to begin data collection. 
+After installation completes, we simply need to run a Python script to begin data collection. Let's put this script in its own directory.
 
 ```
 $ cd /home/pi/
