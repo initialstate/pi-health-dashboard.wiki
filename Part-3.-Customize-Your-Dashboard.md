@@ -14,7 +14,7 @@ In my dashboard, I created multiple views for CPU Temperature, CPU Usage, and ea
 
 ![Initial Dashboard](https://github.com/InitialState/pi-health-dashboard/wiki/img/dashboard_create3.gif)
 
-You can change the view type of tile type by right-clicking on a tile and selecting Configure Tile to bring up the Tile Configuration dialog box. Select the desired Tile Type in the drop-down menu.
+You can change the view type of a tile by right-clicking on the tile and selecting Configure Tile to bring up the Configuration dialog box. Select the desired Tile Type in the drop-down menu.
 
 ![Initial Dashboard](https://github.com/InitialState/pi-health-dashboard/wiki/img/dashboard_create4.gif)
 
