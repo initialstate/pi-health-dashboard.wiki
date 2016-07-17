@@ -46,9 +46,15 @@ We are ready to start collecting system data.
 $ python pihealth.py
 ```
 
-> TIP: If you want to run this script in the background and be sure that it doesn't exit if your SSH connection is broken or the terminal is closed, you can use the following command:
+> **Tip:** If you want to run this script in the background and be sure that it doesn't exit if your SSH connection is broken or the terminal is closed, you can use the following command:
 ```
 $ nohup python pihealth.py &
+```
+
+> **python.h error:** If you get an error referencing python.h whenever you try to use psutil in a script, installing the python development libraries may resolve the error:
+```
+$ sudo apt-get install gcc python-dev
+$ sudo pip install psutil 
 ```
 
 [<< Part 1: Initial State](Part-1.-Initial-State) - [Part 3: Customize Your Dashboard >>](Part-3.-Customize-Your-Dashboard)
