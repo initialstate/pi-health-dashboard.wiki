@@ -1,7 +1,7 @@
-#Create a System Health Dashboard for your Raspberry Pi
+# Create a System Health Dashboard for your Raspberry Pi
 ---
 
-#Introduction
+# Introduction
 
 ![Pi System Health Dashboard](https://github.com/InitialState/pi-health-dashboard/wiki/img/dashboard_final.gif)
 
