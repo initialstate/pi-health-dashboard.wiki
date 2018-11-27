@@ -22,10 +22,10 @@ The gauge graph is extremely useful for data streams such as Disk Usage(%) and C
 
 ![Initial Dashboard](https://github.com/InitialState/pi-health-dashboard/wiki/img/dashboard_final.png)
 
-This is what my dashboard looks like after I finished customizing it. This dashboard is publicly shared for you to play with [here] (https://app.initialstate.com/#/tiles/3fde0e14-aa79-46eb-9a5e-a63c0150d53e). I can get a ton of information-at-a-glance such as disk usage, memory usage, spikes in CPU usages, CPU temperature changes, etc. 
+This is what my dashboard looks like after I finished customizing it. This dashboard is publicly shared for you to play with [here](https://app.initialstate.com/#/tiles/3fde0e14-aa79-46eb-9a5e-a63c0150d53e). I can get a ton of information-at-a-glance such as disk usage, memory usage, spikes in CPU usages, CPU temperature changes, etc. 
 
 ![Initial Dashboard](https://github.com/InitialState/pi-health-dashboard/wiki/img/dashboard_final.gif)
 
-Tiles gives you several options to mine through your data such as the [timeline](http://support.initialstate.com/knowledgebase/articles/716787-tiles-timeline), [comparing two time periods](http://support.initialstate.com/knowledgebase/articles/780828-tiles-comparing-two-time-periods), [multiple signals in one tile](http://support.initialstate.com/knowledgebase/articles/871257-tiles-view-multiple-signals-in-one-tile), and [more](http://support.initialstate.com/knowledgebase/topics/102613-tiles). You can even [view your dashboard on your mobile device](http://support.initialstate.com/knowledgebase/articles/785268-tiles-mobile-support) and [add an app icon to your home screen](http://support.initialstate.com/knowledgebase/articles/785265-mobile-add-icon-to-ios-home-screen).
+Tiles gives you several options to mine through your data such as the timeline, comparing two time periods, multiple signals in one tile, and more. You can even view your dashboard on your mobile device and add an app icon to your home screen.
 
 [<< Part 2: psutil](Part-2.-psutil)
