@@ -1,7 +1,7 @@
 We want to stream all of our Pi system utilization data to a cloud service and have that service turn our data into a nice dashboard that we can access from our laptop or mobile device. Our data needs a destination. We will use Initial State as that destination.
 
 ### Step 1: Register for Initial State Account
-Go to  [https://api.init.st/auth/#/register/](https://api.init.st/auth/#/register/?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pi%20Streaming%20Presence%20Detector%20-%20%5BSU%5D%20-%20sign%20up) and create a new account.
+Go to  [https://iot.app.initialstate.com/](https://iot.app.initialstate.com/?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pi%20Streaming%20Presence%20Detector%20-%20%5BSU%5D%20-%20sign%20up) and create a new account or log in with an existing account.
 
 ### Step 2: Install the ISStreamer
 Install the Initial State Python module onto your Raspberry Pi:
