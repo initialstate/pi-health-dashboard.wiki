@@ -65,7 +65,7 @@ $ nano is_example.py
 
 On line 15, you will see a line that starts with `streamer = Streamer(bucket_ ...`. This lines creates a new data bucket named “Python Stream Example” and is associated with your account. This association happens because of the `access_key=”...”` parameter on that same line. That long series of letters and numbers is your Initial State account access key. If you go to your Initial State account in your web browser, click on your username in the top right, then go to “my account”, you will find that same access key at the bottom of the page under “Streaming Access Keys”.
 
-![Access Keys](https://github.com/InitialState/beerfridge/wiki/img/access-keys.png)
+![Access Key short](https://user-images.githubusercontent.com/43038812/54622448-9a116a00-4a37-11e9-9942-2d40834673f5.jpg)
 
 Every time you create a data stream, that access key will direct that data stream to your account (so don’t share your key with anyone).
 
@@ -79,11 +79,9 @@ $ python is_example.py
 ### Step 6: Profit
 Go back to your Initial State account in your web browser. A new data bucket called “Python Stream Example” should have shown up on the left in your log shelf (you may have to refresh the page). Click on this bucket and then click on the Waves icon to view the test data.
 
-![Example Stream Screenshot](https://github.com/InitialState/beerfridge/wiki/img/example-stream.png)
-
 You will want to step through the Waves tutorial to familiarize yourself with how to use this data visualization tool. Next, view the data in Tiles to see this same data in dashboard form. 
 
-![Example Stream Screenshot](https://github.com/InitialState/beerfridge/wiki/img/example-stream-tiles.png)
+<img width="1659" alt="Python Streamer Tiles" src="https://user-images.githubusercontent.com/43038812/54622515-b6150b80-4a37-11e9-9c23-eda64970293a.png">
 
 You are now ready to start streaming real data from your Pi and more.
 
