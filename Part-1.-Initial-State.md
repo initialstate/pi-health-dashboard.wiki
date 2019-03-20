@@ -4,7 +4,7 @@ We want to stream all of our Pi system utilization data to a cloud service and h
 Go to  [https://iot.app.initialstate.com/](https://iot.app.initialstate.com/?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pi%20Streaming%20Presence%20Detector%20-%20%5BSU%5D%20-%20sign%20up) and create a new account or log in with an existing account.
 
 ### Step 2: Install the ISStreamer
-Install the Initial State Python module onto your Raspberry Pi:
+Install the Initial State Python module onto your Raspberry Pi.
 
 At a command prompt (either via SSH'ing into your Pi or directly on your Pi), run the following command:
 
@@ -52,7 +52,16 @@ Where do you want to save the example? [default: ./is_example.py]:
 
 You can either type a custom local path or hit enter to accept the default.
 
-You will be prompted for your username and password that you just created when you registered your Initial State account. Enter both and the installation will complete.
+```
+Please select which Initial State app you're using:
+1. app.initialstate.com
+2. [NEW!] iot.app.initialstate.com
+Enter choice 1 or 2:
+Enter iot.app.initialstate.com user name:
+Enter iot.app.initialstate.com password:
+```
+
+You will be prompted to select if you are using the Legacy service or new IoT service. If you recently created an account select option 2. Enter your username and password that you just created when you registered your Initial State account and the installation will complete.
 
 ### Step 4: Access Keys
 Let’s take a look at the example script that was created.
@@ -63,7 +72,7 @@ Let’s take a look at the example script that was created.
 $ nano is_example.py
 ```
 
-On line 15, you will see a line that starts with `streamer = Streamer(bucket_ ...`. This lines creates a new data bucket named “Python Stream Example” and is associated with your account. This association happens because of the `access_key=”...”` parameter on that same line. That long series of letters and numbers is your Initial State account access key. If you go to your Initial State account in your web browser, click on your username in the top right, then go to “my account”, you will find that same access key at the bottom of the page under “Streaming Access Keys”.
+On line 15, you will see a line that starts with `streamer = Streamer(bucket_ ...`. This lines creates a new data bucket named “Python Stream Example” and is associated with your account. This association happens because of the `access_key=”...”` parameter on that same line. That long series of letters and numbers is your Initial State account access key. If you go to your Initial State account in your web browser, click on your username in the top right and go to my settings. You will find that same access key under Streaming Access Keys.
 
 ![Access Key short](https://user-images.githubusercontent.com/43038812/54622448-9a116a00-4a37-11e9-9942-2d40834673f5.jpg)
 
